@@ -23,7 +23,20 @@
 //! descriptive `String` error for a missing comma or a bad number.
 
 pub fn parse_pair(input: &str) -> Result<(i32, i32), String> {
-    todo!("implement me")
+    let (left, right) = input
+        .split_once(',')
+        .ok_or_else(|| format!("missing comma in {input:?}"))?;
+
+    let a = left
+        .trim()
+        .parse::<i32>()
+        .map_err(|e| format!("bad left number: {e}"))?;
+    let b = right
+        .trim()
+        .parse::<i32>()
+        .map_err(|e| format!("bad right number: {e}"))?;
+
+    Ok((a, b))
 }
 
 #[cfg(test)]

@@ -54,7 +54,7 @@ Streak: ☐ ☐ ☐ ☐ ☐ ☐ ☐
 
 Streak: ☐ ☐ ☐ ☐ ☐ ☐ ☐
 
-- [ ] **Day 15 — `Result` and `?`** · `cargo test day15`
+- [x] **Day 15 — `Result` and `?`** · `cargo test day15`
   - Stretch: replace `String` errors with a custom error enum.
 - [ ] **Day 16 — Panic vs `Result`** · `cargo test day16`
   - Stretch: write a `main` that reads a file with `?`.
