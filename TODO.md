@@ -56,7 +56,7 @@ Streak: ☐ ☐ ☐ ☐ ☐ ☐ ☐
 
 - [x] **Day 15 — `Result` and `?`** · `cargo test day15`
   - Stretch: replace `String` errors with a custom error enum.
-- [ ] **Day 16 — Panic vs `Result`** · `cargo test day16`
+- [x] **Day 16 — Panic vs `Result`** · `cargo test day16`
   - Stretch: write a `main` that reads a file with `?`.
 - [ ] **Day 17 — Traits** · `cargo test day17`
   - Stretch: implement `Summary` for a `Tweet` and use `dyn Summary`.

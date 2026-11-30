@@ -25,7 +25,12 @@
 //! **Exercise:** return the average, or an explanatory error for an empty slice.
 
 pub fn average(xs: &[i64]) -> Result<f64, String> {
-    todo!("implement me")
+    if xs.is_empty() {
+        return Err("slice is empty".to_string());
+    }
+
+    let sum: i64 = xs.iter().sum();
+    Ok(sum as f64 / xs.len() as f64)
 }
 
 #[cfg(test)]
