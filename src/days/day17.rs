@@ -40,7 +40,7 @@ pub trait Summary {
 
 impl Summary for Article {
     fn summarize(&self) -> String {
-        todo!("implement me")
+        format!("{} by {}", self.title, self.author)
     }
 }
 

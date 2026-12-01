@@ -58,7 +58,7 @@ Streak: ☐ ☐ ☐ ☐ ☐ ☐ ☐
   - Stretch: replace `String` errors with a custom error enum.
 - [x] **Day 16 — Panic vs `Result`** · `cargo test day16`
   - Stretch: write a `main` that reads a file with `?`.
-- [ ] **Day 17 — Traits** · `cargo test day17`
+- [x] **Day 17 — Traits** · `cargo test day17`
   - Stretch: implement `Summary` for a `Tweet` and use `dyn Summary`.
 - [ ] **Day 18 — Generics** · `cargo test day18`
   - Stretch: add a `Pair<T>` struct with a `larger` method.
